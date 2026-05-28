@@ -1,0 +1,45 @@
+# Semantic Cache Configuration
+# Load this file at agent startup and pass to SemanticCache(config=...)
+# Edit this file to change vector DB, embedding model, TTL, etc.
+
+backend: qdrant
+
+# Incremental embedding pipeline (manifest + change detection)
+# Override manifest path via MANIFEST_DB_PATH env
+ingestion:
+  default_namespace: kb
+  manifest_db_path: data/manifest.db
+  manifest_backend: sqlite
+
+# Qdrant (when backend=qdrant)
+qdrant_host: localhost
+qdrant_port: 6333
+qdrant_embedding_size: 1536
+qdrant_collection_l1: semantic_cache_l1
+qdrant_collection_l2: tool_cache_l2
+qdrant_collection_kb: knowledge_base_kb
+
+# Redis (when backend=redis) — requires Redis Stack: docker run -d -p 6379:6379 redis/redis-stack:latest
+# redis_url: redis://localhost:6379
+# redis_embedding_size: 1536
+# redis_index_prefix: semantic_cache
+
+# Embedding
+embedding_model: openai
+openai_embedding_model: text-embedding-3-small
+# openai_api_key: set via OPENAI_API_KEY env var if not specified
+sentence_transformer_model: all-MiniLM-L6-v2
+
+# L1 query cache
+l1_similarity_threshold: 0.90
+l1_min_confidence_to_cache: 0.8
+l1_ttl_seconds: 86400
+
+# L2 tool cache
+tool_cache_similarity_threshold: 0.9
+tool_default_ttl_seconds: 3600
+tool_ttl_web_search_seconds: 900
+tool_ttl_db_query_seconds: 900
+tool_ttl_calculation_seconds: 86400
+tool_ttl_static_api_seconds: 21600
+tool_cache_max_entries: 10000

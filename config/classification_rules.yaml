@@ -1,0 +1,18 @@
+# Classification rules for document-level overrides.
+# Applied during ingestion. Rules escalate sensitivity (never downgrade).
+#
+# sensitivity_level: 1=public, 2=internal/employee, 3=hr_confidential
+
+# Keywords in filename (substring match, case-insensitive).
+# If any keyword matches, escalate to the given level.
+filename_keywords:
+  payroll: 3
+  compensation: 3
+  taxable: 3
+  awards: 3
+  severance: 3
+  bonus: 3
+  overpayment: 3
+  underpayment: 3
+  employment-related: 3
+  "w-2": 3

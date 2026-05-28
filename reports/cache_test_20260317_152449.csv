@@ -1,0 +1,211 @@
+pass,question_num,question,cluster,cache_status,layer,l2_tools_hit,elapsed_seconds,entry_id,input_tokens,output_tokens,total_tokens,cost_usd
+1,1,I need to submit a pay adjustment because an employee wasn't paid for additional...,underpayments,miss,full_rag,,12.51,,2216,226,2442,0.000468
+1,2,How do I adjust an employee's pay when there was an underpayment? I need to use ...,underpayments,miss,full_rag,kb_search,8.78,,3256,109,3365,0.000554
+1,3,What's the procedure for submitting a payroll adjustment for hourly rate changes...,underpayments,miss,full_rag,kb_search,10.16,,3756,112,3868,0.000631
+1,4,An employee's separation vacation wasn't paid. How do I submit a payroll adjustm...,underpayments,miss,full_rag,kb_search,8.12,,3370,99,3469,0.000565
+1,5,I need to correct a pay mistake—the employee didn't get paid for overtime. What'...,underpayments,miss,full_rag,kb_search,12.47,,3603,325,3928,0.000735
+1,6,How long does it take for a pay adjustment submitted through PARIS to be paid? W...,underpayments,miss,full_rag,kb_search,10.24,,4097,195,4292,0.000732
+1,7,What happens to unclaimed payroll checks? How long does UPB hold them?,unclaimed,miss,full_rag,,8.12,,2806,230,3036,0.000559
+1,8,An employee never picked up their paycheck. What's the procedure for handling un...,unclaimed,miss,full_rag,kb_search,7.32,,2814,258,3072,0.000577
+1,9,I have unclaimed checks for active employees. Do I need to fill out the Return P...,unclaimed,miss,full_rag,,7.64,,2524,98,2622,0.000437
+1,10,How long do I have to submit unclaimed payroll checks to UPB after payday?,unclaimed,miss,full_rag,kb_search,4.83,,2810,140,2950,0.000505
+1,11,What happens to uncashed checks after 6 months? Can employees still claim them?,unclaimed,miss,full_rag,,8.39,,2598,128,2726,0.000467
+1,12,Where do employees go to claim an unclaimed paycheck? Is it at the Payroll Servi...,unclaimed,miss,full_rag,kb_search,4.79,,2818,122,2940,0.000496
+1,13,How do I report tip income for employees? What are the IRS requirements?,tip,miss,full_rag,,10.74,,2480,326,2806,0.000568
+1,14,My unit has a food service operation. When do employees need to report tips on t...,tip,miss,full_rag,,8.97,,2386,184,2570,0.000468
+1,15,What is the $30 threshold for tip reporting? When must employees report tips?,tip,miss,full_rag,,10.11,,2700,209,2909,0.00053
+1,16,How does the university handle tip income for tax withholding? What earn code do...,tip,miss,full_rag,,10.54,,2670,238,2908,0.000543
+1,17,What's the difference between a large food service operation and when employees ...,tip,miss,full_rag,,10.06,,2790,321,3111,0.000611
+1,18,Where do reported tips show up on the W-2? Are they in Box 1 and Box 16?,tip,miss,full_rag,kb_search,7.9,,3690,123,3813,0.000627
+1,19,What is the policy for processing employee recognition awards? Can we give cash ...,awards,miss,full_rag,kb_search,11.87,,5055,179,5234,0.000866
+1,20,How do I process an employee recognition award payment? What are the eligibility...,awards,miss,full_rag,kb_search,6.7,,5865,182,6047,0.000989
+1,21,Are employee awards taxable? Can they be used as a substitute for salary increas...,awards,miss,full_rag,kb_search,9.92,,5850,171,6021,0.00098
+1,22,What does IRS Publication 525 say about employee recognition awards? I need to p...,awards,miss,full_rag,kb_search,7.2,,3390,100,3490,0.000568
+1,23,Do we need to present a certificate with the award? Who generates it?,awards,miss,full_rag,kb_search,6.7,,4057,101,4158,0.000669
+1,24,What happens if someone misrepresents an award? Is there disciplinary action?,awards,miss,full_rag,kb_search,8.63,,3411,106,3517,0.000575
+1,25,An employee was overpaid. How do I correct a payroll overpayment?,overpayments,miss,full_rag,kb_search,6.57,,3522,91,3613,0.000583
+1,26,What's the Overpayments Table and how do I use it to process an overpayment corr...,overpayments,miss,full_rag,kb_search,9.23,,3288,108,3396,0.000558
+1,27,Does UPB charge a service fee when we recover an overpayment? Is it charged to r...,overpayments,miss,full_rag,kb_search,7.44,,3249,126,3375,0.000563
+1,28,The employee is repaying the overpayment. How does UPB credit our unit's FOAPAL?,overpayments,miss,full_rag,,8.81,,3276,131,3407,0.00057
+1,29,Can I appeal the service fee for an overpayment recovery? What's the process?,overpayments,miss,full_rag,kb_search,6.88,,3296,114,3410,0.000563
+1,30,"When an employee terminates, how do we pay out their accrued vacation and sick l...",separation,miss,full_rag,kb_search,6.61,,4019,108,4127,0.000668
+1,31,What percentage of sick leave is paid at separation? Is it 50% of compensable si...,separation,miss,full_rag,kb_search,7.27,,3986,95,4081,0.000655
+1,32,How do I process payroll separation for vacation and sick leave? What's the HRFE...,separation,miss,full_rag,kb_search,9.2,,4654,191,4845,0.000813
+1,33,Does the vacation and sick leave payout go through UPB? What form do I need?,separation,miss,full_rag,kb_search,9.4,,5307,193,5500,0.000912
+1,34,"When we process a separation, does SURS get notified? What triggers the terminat...",separation,miss,full_rag,kb_search,8.93,,5462,186,5648,0.000931
+1,35,The employee has multiple jobs. How is the separation vacation pay rate calculat...,separation,miss,full_rag,kb_search,6.76,,3135,101,3236,0.000531
+1,36,What fringe benefits are taxable and need to be reported to UPB? Things like eve...,fringe,miss,full_rag,kb_search,7.25,,3670,121,3791,0.000623
+1,37,How do I submit taxable fringe benefit payments? When is the Fringe Benefit Repo...,fringe,miss,full_rag,kb_search,9.87,,4583,181,4764,0.000796
+1,38,What's the difference between a net award and gross award for taxable benefits? ...,fringe,miss,full_rag,kb_search,8.22,,5112,168,5280,0.000868
+1,39,What withholding rate does UPB use for taxable fringe benefits? Is it the Supple...,fringe,miss,full_rag,kb_search,7.21,,3694,137,3831,0.000636
+1,40,Tuition benefits are taxable. How are income taxes withheld for taxable tuition?,fringe,miss,full_rag,kb_search,8.07,,3557,96,3653,0.000591
+1,41,How do we process payments for severance or resignation agreements? What approva...,agreements,miss,full_rag,kb_search,7.78,,3256,118,3374,0.000559
+1,42,We have an employment-related agreement—lump sum for services. How does UPB proc...,agreements,miss,full_rag,kb_search,8.18,,3223,116,3339,0.000553
+1,43,Do employment agreement payments have SURS withholding? What about federal and s...,agreements,miss,full_rag,kb_search,9.53,,4689,185,4874,0.000814
+1,44,Where does the unit submit the agreement for UPB to process? Is it through PARIS...,agreements,miss,full_rag,kb_search,7.6,,3571,109,3680,0.000601
+1,45,What's the process when Central HR loads the Final Agreement into Web Xtender?,agreements,miss,full_rag,kb_search,9.0,,3197,92,3289,0.000535
+1,46,What are the responsibilities of a unit payroll contact? What procedures must th...,unit_contact,miss,full_rag,,12.24,,3080,416,3496,0.000712
+1,47,Our unit needs to designate a payroll contact. What does that person need to do ...,unit_contact,miss,full_rag,kb_search,8.58,,3096,399,3495,0.000704
+1,48,Does each unit need a contingency plan if the payroll contact is on vacation?,unit_contact,miss,full_rag,kb_search,7.33,,3497,105,3602,0.000588
+1,49,What happens when an appointment changes and we haven't submitted the HRFE trans...,unit_contact,miss,full_rag,kb_search,8.93,,3481,218,3699,0.000653
+1,50,"Which procedures does the unit payroll contact handle—unclaimed checks, underpay...",unit_contact,miss,full_rag,kb_search,7.84,,2814,245,3059,0.000569
+1,51,How do employees submit their work time? Is it Banner WEB Time or Department Tim...,timesheets,miss,full_rag,,12.53,,2304,317,2621,0.000536
+1,52,What's the difference between monthly and bi-weekly payroll? Who needs to report...,timesheets,miss,full_rag,,11.04,,2464,363,2827,0.000587
+1,53,Do Civil Service exempt employees need to report their time? What about non-exem...,timesheets,miss,full_rag,,11.23,,2350,294,2644,0.000529
+1,54,We're setting up a new unit for timesheets. What's the process with University A...,timesheets,miss,full_rag,,12.23,,2128,354,2482,0.000532
+1,55,Can an approver approve their own time in Banner? What if they're also an hourly...,timesheets,miss,full_rag,,8.46,,2358,150,2508,0.000444
+1,56,"What roles do we need in Banner for bi-weekly payroll—Superuser, Originator, App...",timesheets,miss,full_rag,,6.08,,2944,204,3148,0.000564
+1,57,How do we set up the payroll function in Banner and ANA for our unit?,banner,miss,full_rag,,9.05,,2918,280,3198,0.000606
+1,58,What is the Banner payroll Superuser and what do they need to configure?,banner,miss,full_rag,kb_search,7.35,,2916,244,3160,0.000584
+1,59,How do we set up the Time Sheet routing queue in Banner? Who does that?,banner,miss,full_rag,,8.8,,1121,327,1448,0.000364
+1,60,Do all users need Banner training for time entry? Where do we arrange that?,banner,miss,full_rag,,6.8,,2836,114,2950,0.000494
+1,61,What permissions does the unit security contact need to set for Banner and ANA?,banner,miss,full_rag,,7.8,,897,204,1101,0.000257
+1,62,How do I change an employee's job? Who do I contact—university HR?,job_change,miss,full_rag,,8.38,,2138,111,2249,0.000387
+1,63,What's the process for submitting an employee job change to human resources?,job_change,miss,full_rag,kb_search,5.37,,2118,155,2273,0.000411
+1,64,We need to update an employee's job record. Is there an HRFE transaction for tha...,job_change,miss,full_rag,,6.67,,2228,128,2356,0.000411
+1,65,Where can I find information about the HR Front End process for job changes?,job_change,miss,full_rag,kb_search,7.49,,2126,203,2329,0.000441
+1,66,How do I submit a payroll adjustment for an underpayment? What's the process?,para_underpay,miss,full_rag,kb_search,7.34,,3368,106,3474,0.000569
+1,67,What is the procedure to submit a pay adjustment when an employee was underpaid?,para_underpay,miss,full_rag,kb_search,6.37,,3364,106,3470,0.000568
+1,68,I need to use PARIS to fix an underpayment. How do I do that?,para_underpay,miss,full_rag,kb_search,4.48,,3183,94,3277,0.000534
+1,69,How do I correct an underpayment using the PARIS system?,para_underpay,miss,full_rag,kb_search,6.69,,3320,99,3419,0.000557
+1,70,How long does UPB hold unclaimed payroll checks before they're destroyed?,para_unclaimed,miss,full_rag,kb_search,3.82,,2798,115,2913,0.000489
+1,71,What is the holding period for unclaimed paychecks at UPB? When are they destroy...,para_unclaimed,miss,full_rag,,7.21,,2818,129,2947,0.0005
+1,72,Do I need to fill out the Return Payroll Checks form for unclaimed checks?,para_unclaimed,hit,l1,,0.21,7e60ee8d-cbab-4564-ba78-197f6ade9e4c,0,0,0,0.0
+1,73,Is the Return Payroll Checks form required when we have unclaimed payroll checks...,para_unclaimed,miss,full_rag,kb_search,4.4,,2500,103,2603,0.000437
+1,74,What are the IRS requirements for reporting tip income?,para_tip,miss,full_rag,kb_search,7.79,,2460,269,2729,0.00053
+1,75,How does the university comply with IRS regulations for tip income reporting?,para_tip,miss,full_rag,kb_search,6.37,,2472,296,2768,0.000548
+1,76,When must employees report tips? Is there a $30 threshold?,para_tip,hit,l1,,0.23,e976c0ba-9866-4fdc-9c3e-f7507149cf16,0,0,0,0.0
+1,77,What is the $30 tip reporting threshold and when does it apply?,para_tip,hit,l1,,0.22,e976c0ba-9866-4fdc-9c3e-f7507149cf16,0,0,0,0.0
+1,78,Can we give cash for employee recognition awards? What's the policy?,para_awards,hit,l1,,0.23,5d2339c3-6a60-4132-8fd2-fe8df58a5904,0,0,0,0.0
+1,79,What is the policy on cash employee recognition awards? Are they allowed?,para_awards,miss,full_rag,kb_search,6.77,,4265,100,4365,0.0007
+1,80,Are employee recognition awards taxable income?,para_awards,miss,full_rag,kb_search,4.4,,3697,90,3787,0.000609
+1,81,Do employee awards get taxed? Are they considered taxable?,para_awards,miss,full_rag,kb_search,4.73,,3725,91,3816,0.000613
+1,82,How do I correct a payroll overpayment? What's the process?,para_overpay,miss,full_rag,kb_search,5.0,,3405,103,3508,0.000573
+1,83,What is the procedure to fix an overpayment to an employee?,para_overpay,miss,full_rag,kb_search,6.96,,3748,101,3849,0.000623
+1,84,Does UPB charge a service fee for overpayment recovery?,para_overpay,miss,full_rag,kb_search,5.07,,3233,101,3334,0.000546
+1,85,Is there a service fee when we recover an overpayment from an employee?,para_overpay,miss,full_rag,kb_search,5.62,,3278,105,3383,0.000555
+1,86,How do we pay out vacation and sick leave when an employee terminates?,para_separation,hit,l1,,0.2,b3baadd6-030f-419c-91fe-34c332411b0c,0,0,0,0.0
+1,87,What's the process for paying accrued vacation and sick leave at separation?,para_separation,miss,full_rag,kb_search,6.42,,3956,107,4063,0.000658
+1,88,Is 50% of sick leave paid when an employee leaves?,para_separation,miss,full_rag,kb_search,5.8,,3945,117,4062,0.000662
+1,89,What percentage of compensable sick leave is paid at termination?,para_separation,miss,full_rag,kb_search,5.42,,3922,86,4008,0.00064
+1,90,Which fringe benefits are taxable and must be reported to UPB?,para_fringe,hit,l1,,0.2,5d715138-3f1e-4375-838e-467004b303cb,0,0,0,0.0
+1,91,What taxable fringe benefits need to be reported to payroll?,para_fringe,miss,full_rag,kb_search,9.31,,3601,281,3882,0.000709
+1,92,When is the Fringe Benefit Report due? How do I submit it?,para_fringe,miss,full_rag,kb_search,5.08,,3569,107,3676,0.0006
+1,93,What's the deadline for submitting the Fringe Benefit Report to UPB?,para_fringe,miss,full_rag,kb_search,4.95,,3565,97,3662,0.000593
+1,94,How do we process severance or resignation agreement payments?,para_agreements,miss,full_rag,kb_search,5.25,,3210,103,3313,0.000543
+1,95,What's the process for processing payments under employment-related agreements l...,para_agreements,miss,full_rag,kb_search,5.07,,3226,99,3325,0.000543
+1,96,What does a unit payroll contact need to do? What are their responsibilities?,para_unit,miss,full_rag,kb_search,9.13,,3076,433,3509,0.000721
+1,97,What are the duties and procedures for the unit payroll contact?,para_unit,hit,l1,,0.2,081702c1-9d1e-472c-8b3a-a61b11c0997e,0,0,0,0.0
+1,98,Do employees use Banner WEB Time or Department Time Entry to submit time?,para_timesheets,hit,l1,,0.19,b579a4b2-7d5e-4035-bb96-00d67f42f17f,0,0,0,0.0
+1,99,What's the difference between Banner WEB Time and Department Time Entry for subm...,para_timesheets,miss,full_rag,kb_search,6.9,,2296,296,2592,0.000522
+1,100,Who needs to report time—monthly or bi-weekly employees?,para_timesheets,miss,full_rag,kb_search,5.1,,2358,184,2542,0.000464
+1,101,What's the difference between monthly and bi-weekly payroll for time reporting?,para_timesheets,hit,l1,,0.21,8ead786e-2ec3-477d-86e0-016c662ac4a6,0,0,0,0.0
+1,102,How do we set up payroll in Banner and ANA for our unit?,para_banner,hit,l1,,0.2,90198b62-aa00-4224-a692-a96a67da87e0,0,0,0,0.0
+1,103,What's the process to set up the payroll function in Banner and ANA?,para_banner,hit,l1,,0.2,90198b62-aa00-4224-a692-a96a67da87e0,0,0,0,0.0
+1,104,Who do I contact to change an employee's job? University HR?,para_job,hit,l1,,0.2,d7a5208e-0a94-47ff-9c2f-1f216cf049ed,0,0,0,0.0
+1,105,How do I submit an employee job change to human resources?,para_job,hit,l1,,0.22,a91b887b-6a57-47ee-8125-9c825f7d1a46,0,0,0,0.0
+2,1,I need to submit a pay adjustment because an employee wasn't paid for additional...,underpayments,hit,l1,,0.23,8b1aec42-632d-4697-88c4-f4a2b048a545,0,0,0,0.0
+2,2,How do I adjust an employee's pay when there was an underpayment? I need to use ...,underpayments,hit,l1,,0.23,665d8499-1686-4342-9634-e71b2818805d,0,0,0,0.0
+2,3,What's the procedure for submitting a payroll adjustment for hourly rate changes...,underpayments,hit,l1,,0.39,74ce94fb-e722-440a-a0ba-f422576dde2f,0,0,0,0.0
+2,4,An employee's separation vacation wasn't paid. How do I submit a payroll adjustm...,underpayments,hit,l1,,0.25,0c8da610-1cbc-4e74-af64-5081d5f997ab,0,0,0,0.0
+2,5,I need to correct a pay mistake—the employee didn't get paid for overtime. What'...,underpayments,hit,l1,,0.19,a154c7df-3342-40d1-bb59-4f1bf026234e,0,0,0,0.0
+2,6,How long does it take for a pay adjustment submitted through PARIS to be paid? W...,underpayments,hit,l1,,0.19,2087fdb5-358f-4df8-b3da-aba2edccf228,0,0,0,0.0
+2,7,What happens to unclaimed payroll checks? How long does UPB hold them?,unclaimed,hit,l1,,0.23,e8f5368d-ef67-4029-a316-1d85a866f0e5,0,0,0,0.0
+2,8,An employee never picked up their paycheck. What's the procedure for handling un...,unclaimed,hit,l1,,0.22,f3c40700-67fe-40cb-ae7f-4100abfa0319,0,0,0,0.0
+2,9,I have unclaimed checks for active employees. Do I need to fill out the Return P...,unclaimed,hit,l1,,0.2,7e60ee8d-cbab-4564-ba78-197f6ade9e4c,0,0,0,0.0
+2,10,How long do I have to submit unclaimed payroll checks to UPB after payday?,unclaimed,hit,l1,,0.2,9804ec91-ff3c-4715-af7c-79032e459c44,0,0,0,0.0
+2,11,What happens to uncashed checks after 6 months? Can employees still claim them?,unclaimed,hit,l1,,0.3,640d713c-c475-4f35-bbd0-3c63d927fb6d,0,0,0,0.0
+2,12,Where do employees go to claim an unclaimed paycheck? Is it at the Payroll Servi...,unclaimed,hit,l1,,0.2,68587c33-66fd-43ac-9271-3764e4ff045f,0,0,0,0.0
+2,13,How do I report tip income for employees? What are the IRS requirements?,tip,hit,l1,,0.21,6ea9e352-4419-4eaf-bc40-8aea4b6d1033,0,0,0,0.0
+2,14,My unit has a food service operation. When do employees need to report tips on t...,tip,hit,l1,,0.2,016afbaa-abce-4dd1-b28f-2c1933bcd59a,0,0,0,0.0
+2,15,What is the $30 threshold for tip reporting? When must employees report tips?,tip,hit,l1,,0.19,e976c0ba-9866-4fdc-9c3e-f7507149cf16,0,0,0,0.0
+2,16,How does the university handle tip income for tax withholding? What earn code do...,tip,hit,l1,,0.21,dfa64677-30f9-41a8-8711-1c0249b784f8,0,0,0,0.0
+2,17,What's the difference between a large food service operation and when employees ...,tip,hit,l1,,0.19,32805106-a57b-4a69-9012-90fb7687557d,0,0,0,0.0
+2,18,Where do reported tips show up on the W-2? Are they in Box 1 and Box 16?,tip,hit,l1,,0.24,afc9f688-6589-4021-8907-00bc548522d4,0,0,0,0.0
+2,19,What is the policy for processing employee recognition awards? Can we give cash ...,awards,hit,l1,,0.18,5d2339c3-6a60-4132-8fd2-fe8df58a5904,0,0,0,0.0
+2,20,How do I process an employee recognition award payment? What are the eligibility...,awards,hit,l1,,0.42,8a0e4a6d-f234-4fe4-9a6e-a7fe9cdc57f9,0,0,0,0.0
+2,21,Are employee awards taxable? Can they be used as a substitute for salary increas...,awards,hit,l1,,0.17,444953be-19e9-48a3-af10-6e8141aa0b8b,0,0,0,0.0
+2,22,What does IRS Publication 525 say about employee recognition awards? I need to p...,awards,hit,l1,,0.23,d4eba5da-722a-4b4d-b7b0-fed28964f7fd,0,0,0,0.0
+2,23,Do we need to present a certificate with the award? Who generates it?,awards,hit,l1,,0.23,2fa2cb50-9a43-4c71-85f0-16e6f48ed744,0,0,0,0.0
+2,24,What happens if someone misrepresents an award? Is there disciplinary action?,awards,hit,l1,,0.2,4620c33a-dd87-4b8a-a871-b57dfb7c1e0c,0,0,0,0.0
+2,25,An employee was overpaid. How do I correct a payroll overpayment?,overpayments,hit,l1,,0.22,4e6bdb03-e6b0-45f7-a8f3-1db115242873,0,0,0,0.0
+2,26,What's the Overpayments Table and how do I use it to process an overpayment corr...,overpayments,hit,l1,,0.2,d3ab0197-b9f4-40a7-9feb-1635ad18abd5,0,0,0,0.0
+2,27,Does UPB charge a service fee when we recover an overpayment? Is it charged to r...,overpayments,hit,l1,,0.21,c5048fd1-1988-4bea-ba94-6a714b64a9ff,0,0,0,0.0
+2,28,The employee is repaying the overpayment. How does UPB credit our unit's FOAPAL?,overpayments,hit,l1,,0.22,f936aaab-9636-4d25-ac5d-0d1b883b22a9,0,0,0,0.0
+2,29,Can I appeal the service fee for an overpayment recovery? What's the process?,overpayments,hit,l1,,0.18,040644e8-83f9-45bf-b02b-e0d045465482,0,0,0,0.0
+2,30,"When an employee terminates, how do we pay out their accrued vacation and sick l...",separation,hit,l1,,0.26,b3baadd6-030f-419c-91fe-34c332411b0c,0,0,0,0.0
+2,31,What percentage of sick leave is paid at separation? Is it 50% of compensable si...,separation,hit,l1,,0.22,92e9d22e-3784-47e3-a0eb-517d229211ed,0,0,0,0.0
+2,32,How do I process payroll separation for vacation and sick leave? What's the HRFE...,separation,hit,l1,,0.18,56d47928-85e9-4384-874d-a8de7d92ca8a,0,0,0,0.0
+2,33,Does the vacation and sick leave payout go through UPB? What form do I need?,separation,hit,l1,,0.21,8eb7b721-3730-4937-bc1b-c2b52e80e187,0,0,0,0.0
+2,34,"When we process a separation, does SURS get notified? What triggers the terminat...",separation,hit,l1,,0.23,ab43ce01-3c5a-4f21-9790-1c6f3caae9b0,0,0,0,0.0
+2,35,The employee has multiple jobs. How is the separation vacation pay rate calculat...,separation,hit,l1,,0.44,3e3be000-8b02-4abb-937f-149818ffafec,0,0,0,0.0
+2,36,What fringe benefits are taxable and need to be reported to UPB? Things like eve...,fringe,hit,l1,,0.24,5d715138-3f1e-4375-838e-467004b303cb,0,0,0,0.0
+2,37,How do I submit taxable fringe benefit payments? When is the Fringe Benefit Repo...,fringe,hit,l1,,0.19,b418b8f8-c4af-4b9c-9b31-f109243c3ff5,0,0,0,0.0
+2,38,What's the difference between a net award and gross award for taxable benefits? ...,fringe,hit,l1,,0.2,75158ef3-2072-4d76-accf-b158c067cb4a,0,0,0,0.0
+2,39,What withholding rate does UPB use for taxable fringe benefits? Is it the Supple...,fringe,hit,l1,,0.2,282e976b-9396-4d83-ac6c-45c4ae953a8a,0,0,0,0.0
+2,40,Tuition benefits are taxable. How are income taxes withheld for taxable tuition?,fringe,hit,l1,,0.25,256718ba-09a6-4cf6-9447-014cb7d5dee2,0,0,0,0.0
+2,41,How do we process payments for severance or resignation agreements? What approva...,agreements,hit,l1,,0.23,cab4c778-19a1-4261-8678-6ddd48d20df4,0,0,0,0.0
+2,42,We have an employment-related agreement—lump sum for services. How does UPB proc...,agreements,hit,l1,,0.23,aefceded-0de4-46a3-b941-40ba5e201b2d,0,0,0,0.0
+2,43,Do employment agreement payments have SURS withholding? What about federal and s...,agreements,hit,l1,,0.21,973fc4f0-f2a4-4bc7-bb0c-462cd20b8293,0,0,0,0.0
+2,44,Where does the unit submit the agreement for UPB to process? Is it through PARIS...,agreements,hit,l1,,0.23,709566f1-e2e5-4f70-b9f9-bbb59334d3cf,0,0,0,0.0
+2,45,What's the process when Central HR loads the Final Agreement into Web Xtender?,agreements,hit,l1,,0.23,2352256c-284f-4c68-afcf-5d41833d2b52,0,0,0,0.0
+2,46,What are the responsibilities of a unit payroll contact? What procedures must th...,unit_contact,hit,l1,,0.2,081702c1-9d1e-472c-8b3a-a61b11c0997e,0,0,0,0.0
+2,47,Our unit needs to designate a payroll contact. What does that person need to do ...,unit_contact,hit,l1,,0.21,25434726-7bab-43a9-8551-2dd50afad563,0,0,0,0.0
+2,48,Does each unit need a contingency plan if the payroll contact is on vacation?,unit_contact,hit,l1,,0.2,a5851eed-3f40-41e9-bd4d-8fe77990db76,0,0,0,0.0
+2,49,What happens when an appointment changes and we haven't submitted the HRFE trans...,unit_contact,hit,l1,,0.2,557c73d5-2b94-49e5-80ea-c49c98d214b3,0,0,0,0.0
+2,50,"Which procedures does the unit payroll contact handle—unclaimed checks, underpay...",unit_contact,hit,l1,,0.21,ec750b6f-09a1-4647-80ed-f036c138d9a7,0,0,0,0.0
+2,51,How do employees submit their work time? Is it Banner WEB Time or Department Tim...,timesheets,hit,l1,,0.22,b579a4b2-7d5e-4035-bb96-00d67f42f17f,0,0,0,0.0
+2,52,What's the difference between monthly and bi-weekly payroll? Who needs to report...,timesheets,hit,l1,,0.2,8ead786e-2ec3-477d-86e0-016c662ac4a6,0,0,0,0.0
+2,53,Do Civil Service exempt employees need to report their time? What about non-exem...,timesheets,hit,l1,,0.21,43879374-f069-4169-9fff-08b412e4088a,0,0,0,0.0
+2,54,We're setting up a new unit for timesheets. What's the process with University A...,timesheets,hit,l1,,0.22,9267811c-4c15-459c-94fe-58f407665c02,0,0,0,0.0
+2,55,Can an approver approve their own time in Banner? What if they're also an hourly...,timesheets,hit,l1,,0.25,6568fa5c-9b4e-4f70-b2a0-b0d74cc27ad1,0,0,0,0.0
+2,56,"What roles do we need in Banner for bi-weekly payroll—Superuser, Originator, App...",timesheets,hit,l1,,0.23,06888283-5fbc-4608-8a44-5383bda971e0,0,0,0,0.0
+2,57,How do we set up the payroll function in Banner and ANA for our unit?,banner,hit,l1,,0.33,90198b62-aa00-4224-a692-a96a67da87e0,0,0,0,0.0
+2,58,What is the Banner payroll Superuser and what do they need to configure?,banner,hit,l1,,0.18,f989e2aa-6298-4d93-97df-4471c8916db4,0,0,0,0.0
+2,59,How do we set up the Time Sheet routing queue in Banner? Who does that?,banner,hit,l1,,0.2,1665eda6-1da5-43ba-aeb6-8111fe784033,0,0,0,0.0
+2,60,Do all users need Banner training for time entry? Where do we arrange that?,banner,hit,l1,,0.2,c8c3bcda-586b-43c2-bcea-fc47fd696c67,0,0,0,0.0
+2,61,What permissions does the unit security contact need to set for Banner and ANA?,banner,hit,l1,,0.19,93256e88-9d78-42c0-b2c9-1384861f5fdd,0,0,0,0.0
+2,62,How do I change an employee's job? Who do I contact—university HR?,job_change,hit,l1,,0.2,d7a5208e-0a94-47ff-9c2f-1f216cf049ed,0,0,0,0.0
+2,63,What's the process for submitting an employee job change to human resources?,job_change,hit,l1,,0.27,a91b887b-6a57-47ee-8125-9c825f7d1a46,0,0,0,0.0
+2,64,We need to update an employee's job record. Is there an HRFE transaction for tha...,job_change,hit,l1,,0.21,a36adcca-a5ec-442c-93a3-16b33f628520,0,0,0,0.0
+2,65,Where can I find information about the HR Front End process for job changes?,job_change,hit,l1,,0.2,7198ea19-d7eb-49ae-9180-855e2e9b8dd2,0,0,0,0.0
+2,66,How do I submit a payroll adjustment for an underpayment? What's the process?,para_underpay,hit,l1,,0.21,ca2767c8-0bb8-424c-914a-d527432dd7d8,0,0,0,0.0
+2,67,What is the procedure to submit a pay adjustment when an employee was underpaid?,para_underpay,hit,l1,,0.23,ed689e59-3414-48ad-8842-acbbdb44766b,0,0,0,0.0
+2,68,I need to use PARIS to fix an underpayment. How do I do that?,para_underpay,hit,l1,,0.22,d5a69be8-a0cb-4629-9a33-f3dcd2cc3879,0,0,0,0.0
+2,69,How do I correct an underpayment using the PARIS system?,para_underpay,hit,l1,,0.21,dc829ecb-de45-44e6-a03e-b4ba3211554a,0,0,0,0.0
+2,70,How long does UPB hold unclaimed payroll checks before they're destroyed?,para_unclaimed,hit,l1,,0.21,1da07843-0405-48ed-b645-007a85634777,0,0,0,0.0
+2,71,What is the holding period for unclaimed paychecks at UPB? When are they destroy...,para_unclaimed,hit,l1,,0.18,2624a522-bb86-4b8a-9287-e981d9f69c0b,0,0,0,0.0
+2,72,Do I need to fill out the Return Payroll Checks form for unclaimed checks?,para_unclaimed,hit,l1,,0.23,7e60ee8d-cbab-4564-ba78-197f6ade9e4c,0,0,0,0.0
+2,73,Is the Return Payroll Checks form required when we have unclaimed payroll checks...,para_unclaimed,hit,l1,,0.21,12d5afca-6058-4d74-bbbb-af7208bd7b97,0,0,0,0.0
+2,74,What are the IRS requirements for reporting tip income?,para_tip,hit,l1,,0.22,bbd50ef5-4047-48fe-bf1b-832a9afa6505,0,0,0,0.0
+2,75,How does the university comply with IRS regulations for tip income reporting?,para_tip,hit,l1,,0.32,ba7b11cb-d0bf-4f79-b212-e16a05fc0dad,0,0,0,0.0
+2,76,When must employees report tips? Is there a $30 threshold?,para_tip,hit,l1,,0.2,e976c0ba-9866-4fdc-9c3e-f7507149cf16,0,0,0,0.0
+2,77,What is the $30 tip reporting threshold and when does it apply?,para_tip,hit,l1,,0.17,e976c0ba-9866-4fdc-9c3e-f7507149cf16,0,0,0,0.0
+2,78,Can we give cash for employee recognition awards? What's the policy?,para_awards,hit,l1,,0.2,2e55f579-dce0-4fa6-b553-6349dfa0541d,0,0,0,0.0
+2,79,What is the policy on cash employee recognition awards? Are they allowed?,para_awards,hit,l1,,0.23,2e55f579-dce0-4fa6-b553-6349dfa0541d,0,0,0,0.0
+2,80,Are employee recognition awards taxable income?,para_awards,hit,l1,,0.2,334d3299-346a-48e1-b8ab-8a1c160fe49d,0,0,0,0.0
+2,81,Do employee awards get taxed? Are they considered taxable?,para_awards,hit,l1,,0.2,b0e34acb-41c4-45ee-a8c1-923b58c6c312,0,0,0,0.0
+2,82,How do I correct a payroll overpayment? What's the process?,para_overpay,hit,l1,,0.23,e68a5fd9-6cc1-479d-9924-5ec99b641d89,0,0,0,0.0
+2,83,What is the procedure to fix an overpayment to an employee?,para_overpay,hit,l1,,0.22,0cf84167-fe83-4256-b1ff-f05a461fe534,0,0,0,0.0
+2,84,Does UPB charge a service fee for overpayment recovery?,para_overpay,hit,l1,,0.26,a664ab76-2007-481a-8656-bab4d90ba4cd,0,0,0,0.0
+2,85,Is there a service fee when we recover an overpayment from an employee?,para_overpay,hit,l1,,0.21,32714df6-f195-45f4-b80b-6f03add162e9,0,0,0,0.0
+2,86,How do we pay out vacation and sick leave when an employee terminates?,para_separation,hit,l1,,0.2,b3baadd6-030f-419c-91fe-34c332411b0c,0,0,0,0.0
+2,87,What's the process for paying accrued vacation and sick leave at separation?,para_separation,hit,l1,,0.18,07d77132-04ec-4e2e-a01d-266eb903c6a0,0,0,0,0.0
+2,88,Is 50% of sick leave paid when an employee leaves?,para_separation,hit,l1,,0.23,0c8c0e72-a02b-4450-8677-78b7ea1602db,0,0,0,0.0
+2,89,What percentage of compensable sick leave is paid at termination?,para_separation,hit,l1,,0.31,c89ba140-e7ce-4728-874a-56c4dff6c2f9,0,0,0,0.0
+2,90,Which fringe benefits are taxable and must be reported to UPB?,para_fringe,hit,l1,,0.18,5d715138-3f1e-4375-838e-467004b303cb,0,0,0,0.0
+2,91,What taxable fringe benefits need to be reported to payroll?,para_fringe,hit,l1,,0.15,e65727d4-47d5-4510-a121-eefd785b8797,0,0,0,0.0
+2,92,When is the Fringe Benefit Report due? How do I submit it?,para_fringe,hit,l1,,0.18,79f6e823-6ec0-40ed-a724-069e0aeb863a,0,0,0,0.0
+2,93,What's the deadline for submitting the Fringe Benefit Report to UPB?,para_fringe,hit,l1,,0.19,4666337b-428a-4603-b988-6b2659c43ab2,0,0,0,0.0
+2,94,How do we process severance or resignation agreement payments?,para_agreements,hit,l1,,0.2,047c3a5b-ec45-4af9-806d-6155b7e93b4b,0,0,0,0.0
+2,95,What's the process for processing payments under employment-related agreements l...,para_agreements,hit,l1,,0.21,23441ae3-4476-40cb-963e-a55cb7d80794,0,0,0,0.0
+2,96,What does a unit payroll contact need to do? What are their responsibilities?,para_unit,hit,l1,,0.24,f59df4fc-82ee-496a-8563-87743672c6f0,0,0,0,0.0
+2,97,What are the duties and procedures for the unit payroll contact?,para_unit,hit,l1,,0.23,081702c1-9d1e-472c-8b3a-a61b11c0997e,0,0,0,0.0
+2,98,Do employees use Banner WEB Time or Department Time Entry to submit time?,para_timesheets,hit,l1,,0.21,b579a4b2-7d5e-4035-bb96-00d67f42f17f,0,0,0,0.0
+2,99,What's the difference between Banner WEB Time and Department Time Entry for subm...,para_timesheets,hit,l1,,0.2,957aa2ff-5e5e-41b6-8b38-aefe156b672c,0,0,0,0.0
+2,100,Who needs to report time—monthly or bi-weekly employees?,para_timesheets,hit,l1,,0.23,3469a3c4-a6a2-47c9-a686-0ae64192cbca,0,0,0,0.0
+2,101,What's the difference between monthly and bi-weekly payroll for time reporting?,para_timesheets,hit,l1,,0.22,8ead786e-2ec3-477d-86e0-016c662ac4a6,0,0,0,0.0
+2,102,How do we set up payroll in Banner and ANA for our unit?,para_banner,hit,l1,,0.21,90198b62-aa00-4224-a692-a96a67da87e0,0,0,0,0.0
+2,103,What's the process to set up the payroll function in Banner and ANA?,para_banner,hit,l1,,0.28,90198b62-aa00-4224-a692-a96a67da87e0,0,0,0,0.0
+2,104,Who do I contact to change an employee's job? University HR?,para_job,hit,l1,,0.2,d7a5208e-0a94-47ff-9c2f-1f216cf049ed,0,0,0,0.0
+2,105,How do I submit an employee job change to human resources?,para_job,hit,l1,,0.2,a91b887b-6a57-47ee-8125-9c825f7d1a46,0,0,0,0.0

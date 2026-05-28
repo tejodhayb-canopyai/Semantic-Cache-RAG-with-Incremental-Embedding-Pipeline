@@ -1,0 +1,35 @@
+
+================================================================================
+CACHE HIT/MISS TEST REPORT
+Generated: 2026-03-17T15:24:49.234269
+Total questions: 105
+================================================================================
+
+PASS 1 (first run - cold cache):
+  L1 Cache HIT:    13 (12.4%)
+  L1 Cache MISS:   92 (87.6%)
+  L2 tool hits:    68 (in 68 questions)
+  Errors:          0
+  Total time:    720.88s
+  Total tokens:  316,728
+  Total cost:    $0.0546
+
+PASS 2 (second run - warm cache):
+  L1 Cache HIT:   105 (100.0%)
+  L1 Cache MISS:    0 (0.0%)
+  L2 tool hits:     0 (in 0 questions)
+  Errors:          0
+  Total time:    23.22s
+  Total tokens:  0
+  Total cost:    $0.0000
+
+ANALYSIS:
+  - L1: Query cache. Pass 1 may have hits for semantically similar questions.
+  - L2: Tool cache (kb_search, web_search). Hits when similar tool calls recur.
+  - Pass 2: L1 hits expected for most questions; L2 hits for repeated tool calls.
+  - Speedup: Pass 2 was 31.0x faster.
+  - Tokens saved by cache (Pass 2): 316,728
+  - Cost saved by cache (Pass 2): $0.0546
+
+CSV report: reports\cache_test_20260317_152449.csv
+================================================================================

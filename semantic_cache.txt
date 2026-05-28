@@ -1,0 +1,228 @@
+
+Here is a **single linear playbook** you can follow after a clean slate. It reuses your repo layout (`KB_DATA_DIR`, namespace `kb`) and adds a small helper so you are not dependent on Qdrant UI filters.
+
+---
+
+## Phase 0 — Reset (you said you will do this)
+
+1. In **Qdrant Dashboard**, delete or truncate:
+   - **KB** collection: `knowledge_base_kb` (or whatever matches `config/cache_config.yaml` / `.env`).
+   - **Semantic cache** collections (`semantic_cache_l1`, `tool_cache_l2`) if you also cleared those — optional for KB-only tests.
+
+2. Delete **`data/manifest.db`** on disk (or move it aside).
+
+3. **Optional for demos:** turn the manifest snapshot table back on for one session so rows show `run`, `ch_hashes`, etc.  
+   In PowerShell: `$env:KB_MANIFEST_SNAPSHOT_LIMIT='60'` (this overrides `.env` for that window).  
+   Leave it off if you prefer a short terminal; the inspect script below is enough for Qdrant.
+
+4. Confirm corpus path: **`KB_DATA_DIR`** (e.g. `data`).
+
+---
+
+## Tool: list all KB points for one `document_id`
+
+From **`F:\ITShoulders\Semantic_Cache_RAG`**:
+
+```powershell
+python scripts/inspect_kb_document.py public/uic_regulations.txt
+```
+
+Use the **exact** `document_id` from the ingestion report (same string as manifest / paths under `KB_DATA_DIR`, e.g. `hr/policies/....pdf`).
+
+**What you get:**
+
+- `point count`
+- `chunk_index` list (e.g. `[0, 1]`)
+- Each row: `idx`, **Qdrant point id** (UUID), **text preview** from payload
+
+Keep these outputs in a scratch file so you can compare **before → after** for B1, B2, B3.
+
+---
+
+## B1 — Modified document: no leftover chunks
+
+**Goal:** After you change a file, Qdrant should only have points for the **new** chunk layout—no extra points from an **old** layout (e.g. still 3 points when the doc should only be 2 chunks).
+
+### B1.1 — Baseline ingest
+
+```powershell
+python -m cache_agent.ingestion
+```
+
+Pick your guinea-pig file (example: `data/public/uic_regulations.txt` → `document_id` `public/uic_regulations.txt`).  
+If that file is **not** in the corpus yet, add it and run ingest again so it appears as **Added**.
+
+### B1.2 — Record “before modify”
+
+```powershell
+python scripts/inspect_kb_document.py public/uic_regulations.txt
+```
+
+**Write down:** `point count`, full `chunk_index` line, and the **`qdrant_point_id`** per idx (copy-paste).
+
+### B1.3 — Change the file (stress re-chunking)
+
+Edit `public/uic_regulations.txt` so chunking changes meaningfully, for example:
+
+- Append several paragraphs **or**
+- One short line → long multi-paragraph body (your earlier **1 → 2 chunks** case is ideal).
+
+Save the file.
+
+### B1.4 — Ingest and confirm report
+
+```powershell
+python -m cache_agent.ingestion
+```
+
+**Expect:** `Modified: 1` and that doc’s `doc_id` in **Modified doc_ids**. Other files **Skipped** if unchanged.
+
+### B1.5 — Record “after modify”
+
+```powershell
+python scripts/inspect_kb_document.py public/uic_regulations.txt
+```
+
+**Pass criteria:**
+
+1. **`point count`** and **`chunk_index`** set match the **new** manifest (your snapshot table `chunks` / `ch_hashes` if enabled).
+2. **No orphan idx:** you should see exactly `{0..N-1}` with no extra indices (e.g. not `[0,1,2]` if the doc should now be 2 chunks).
+3. **Leftover IDs:** compare to B1.2. After a **full** re-embed path (e.g. doc had no `chunk_hashes` yet, or chunk count changed in a way that drops the per-chunk path), **old** UUIDs for removed indices should be **gone**. If the pipeline reuses stable logical ids `doc_id__i`, some valid idx may keep the **same** UUID after surgery; what you must **not** see is **more** points than chunks or duplicate `chunk_index` values.
+
+If `point count` is higher than `len(chunk_index)` or `chunk_index` has duplicates, something is wrong.
+
+---
+
+## B2 — Deleted document: vectors disappear
+
+### B2.1 — Ensure the doc exists in KB
+
+Use the same file as in B1 (or any **Added** doc). Confirm:
+
+```powershell
+python scripts/inspect_kb_document.py public/uic_regulations.txt
+```
+
+**Expect:** `point count >= 1`.
+
+### B2.2 — Delete the file from disk
+
+Remove **`data/public/uic_regulations.txt`** (or your test file) from `KB_DATA_DIR`, not only from Qdrant.
+
+### B2.3 — Ingest
+
+```powershell
+python -m cache_agent.ingestion
+```
+
+**Expect:** `Deleted: 1` (or more if you removed several files), with that `doc_id` listed under **Deleted doc_ids**. Live docs **Skipped** if unchanged.
+
+### B2.4 — Confirm Qdrant
+
+```powershell
+python scripts/inspect_kb_document.py public/uic_regulations.txt
+```
+
+**Pass criteria:**
+
+- `point count: 0`
+- Message that there are no points
+
+**Also:** that `doc_id` should **not** appear in the manifest snapshot table (it was removed from the manifest).
+
+---
+
+## B3 — Unchanged documents: index untouched
+
+**Goal:** When **another** doc is modified or deleted, a **Skipped** doc should keep the **same** KB points (same count, same ids, same previews) as before that run.
+
+### B3.1 — Two docs in KB
+
+You need at least:
+
+- **Doc A** — you will modify or delete later  
+- **Doc B** — you will **not** touch on disk (stays Skipped)
+
+Example: Doc A = `public/uic_regulations.txt`, Doc B = `public/420dataset%20summary.docx`.
+
+### B3.2 — Baseline inspect for Doc B
+
+```powershell
+python scripts/inspect_kb_document.py "public/420dataset%20summary.docx"
+```
+
+Save full output (count, indices, UUIDs, previews).
+
+### B3.3 — Only change Doc A
+
+Edit Doc A **or** delete Doc A (per B1 or B2). **Do not** change Doc B.
+
+### B3.4 — Ingest
+
+```powershell
+python -m cache_agent.ingestion
+```
+
+**Expect:** Doc B appears under **Skipped**, not Modified.
+
+### B3.5 — Inspect Doc B again
+
+```powershell
+python scripts/inspect_kb_document.py "public/420dataset%20summary.docx"
+```
+
+**Pass criteria:**
+
+- `point count` identical to B3.2  
+- `chunk_index` list identical  
+- **`qdrant_point_id`** per idx **unchanged** (byte-for-byte same UUIDs)  
+- Text previews unchanged  
+
+That is your “no bulk rebuild / no accidental rewrite of skipped docs” check.
+
+---
+
+## C — §4.3 Per-chunk surgical embedding (deeper check)
+
+**Ideas:**
+
+1. **Must have ≥ 2 chunks** for the same `document_id`. Easiest levers:
+   - Temporarily set **`KB_CHUNK_SIZE`** low (e.g. `200`) and **`KB_CHUNK_OVERLAP`** small (e.g. `0`) in `.env` for this test **only**, **or**
+   - Use a `.txt` with two **large** paragraphs (blank line between) so the splitter yields 2+ chunks at your default 1000.
+
+2. **First ingest** (or full re-add after delete) so the doc is **Added** and manifest stores **`chunk_hashes`**.
+
+3. **Inspect** (optional): enable snapshot limit → row shows `ch_hashes` **>= 2** matching `chunks`.
+
+4. **Edit only the first chunk’s text** (first paragraph only); leave everything after the first `\n\n` **identical**.
+
+5. **Ingest again** → **Modified: 1**.
+
+6. **Evidence collection:**
+   - Run `python scripts/interpret_kb_document.py` — **typo** - correct script name `inspect_kb_document.py`
+   - **Chunk 0:** text preview should reflect your edit.  
+   - **Chunk 1+:** previews should match B3-style “unchanged” **if** chunk boundaries stayed aligned (if you only prepend to paragraph 1, chunk 0 may still absorb all edits and chunk 1 might stay identical — that is still valid §4.3 behavior when indices align).
+
+**Strict proof** that only one `embed()` fired is easiest in **pytest** (mock counter). For a **live demo**, Qdrant + payload text + manifest `chunk_hashes` (unchanged for stable chunks) is what you can show.
+
+**Note:** If your edit **shifts** chunk boundaries, more than one chunk’s hash can change — still correct surgery, just not “single chunk” anymore.
+
+---
+
+## Qdrant Dashboard (optional visual)
+
+If the UI exposes a **payload filter** on `document_id`, you can mirror the script. If not, rely on **`inspect_kb_document.py`** — it uses the same filter the app would use for scoped reads.
+
+---
+
+## New file in the repo
+
+- **`scripts/inspect_kb_document.py`** — scrolls `knowledge_base_kb` with `document_id == …` and prints count, indices, ids, and text previews.
+
+You can start with **Phase 0**, then **B1 → B2 → B3 → C** in order, saving script output after each “Record” step so the demo has a clear before/after story.
+
+
+
+
+
+According to the minors policy, how many of the required semester hours must be at the 200-level or above?

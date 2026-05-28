@@ -1,0 +1,39 @@
+# Core
+qdrant-client>=1.7.0
+faiss-cpu>=1.7.0
+pydantic>=2.0
+pydantic-settings>=2.0
+python-dotenv>=1.0.0
+langchain
+langchain-openai
+langgraph
+langchain-text-splitters
+pypdf
+python-docx
+
+# Embeddings (pick one or both)
+openai>=1.0.0
+sentence-transformers>=2.2.0
+
+# API
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+httpx>=0.26.0
+
+# Auth (OAuth2, JWT, SQLite)
+python-jose[cryptography]>=3.3.0
+bcrypt>=4.0.0
+python-multipart>=0.0.6
+sqlalchemy>=2.0.0
+aiosqlite>=0.19.0
+email-validator>=2.0.0
+
+# A2A Protocol
+a2a-sdk[http-server]>=0.3
+
+# Config (YAML)
+pyyaml>=6.0
+
+# Dev
+pytest>=7.0
+pytest-asyncio>=0.23
